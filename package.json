@@ -1,0 +1,20 @@
+{
+  "name": "uxl-kit",
+  "version": "0.1.0",
+  "description": "",
+  "scripts": {
+    "dev": "node src/cli.js build",
+    "build": "node src/cli.js build"
+  },
+  "dependencies": {
+    "uxl-core": "file:../uxl-core/uxl-core-0.1.0.tgz",
+    "nearley": "^2.20.1"
+  },
+  "bin": {
+    "uxl": "src/cli.js"
+  },
+  "keywords": [],
+  "author": "Viacheslav Soldatov viacheslavsoldatov@gmail.com",
+  "license": "Apache-2.0",
+  "type": "module"
+}
